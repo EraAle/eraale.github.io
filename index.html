@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hanjin Park</title>
+  <meta name="author" content="Hanjin Park">
+  <meta name="description" content="Hanjin Park, undergraduate researcher at the Hardware-AI Laboratory, Yonsei University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --text: #1a1a1a;
+      --muted: #555;
+      --link: #1772d0;
+      --link-hover: #f09228;
+      --bg: #ffffff;
+      --rule: #e6e6e6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Lato", Verdana, Helvetica, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 16px 24px;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover, a:focus { color: var(--link-hover); }
+    .intro {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+    .intro .text { flex: 1 1 63%; }
+    .intro .photo { flex: 0 0 37%; text-align: center; }
+    .intro img {
+      width: 100%;
+      max-width: 260px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 400;
+      text-align: center;
+      margin: 0 0 16px;
+    }
+    h2 {
+      font-size: 22px;
+      font-weight: 400;
+      margin: 36px 0 8px;
+    }
+    p { margin: 0 0 14px; }
+    .links { text-align: center; margin-top: 8px; }
+    .links a { margin: 0 4px; }
+    .links .sep { color: var(--muted); }
+    footer {
+      margin-top: 48px;
+      padding-top: 12px;
+      border-top: 1px solid var(--rule);
+      text-align: right;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    @media (max-width: 640px) {
+      .intro { flex-direction: column-reverse; gap: 16px; }
+      .intro .photo img { max-width: 200px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="intro">
+      <div class="text">
+        <h1>Hanjin Park</h1>
+        <p>
+          I am an undergraduate researcher at the
+          <a href="https://hai.yonsei.ac.kr/">Hardware-AI Laboratory (HAI Lab)</a>,
+          Department of System Semiconductor Engineering, Yonsei University,
+          advised by Prof. <a href="https://hai.yonsei.ac.kr/member-professor.html">Jaeyong Chung</a>.
+        </p>
+        <p>
+          My research goal is to design every kind of semiconductor layout with AI.
+        </p>
+        <p class="links">
+          <a href="mailto:e_ra_@yonsei.ac.kr">Email</a>
+          <span class="sep">/</span>
+          <a href="https://github.com/eraale">GitHub</a>
+        </p>
+      </div>
+      <div class="photo">
+        <img src="images/profile.jpg" alt="Photo of Hanjin Park">
+      </div>
+    </section>
+
+    <footer>
+      Design inspired by <a href="https://jonbarron.info/">Jon Barron</a>.
+    </footer>
+  </main>
+</body>
+</html>
